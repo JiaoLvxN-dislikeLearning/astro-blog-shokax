@@ -9,6 +9,7 @@ import aiContent from "@hyacine/plugin-ai-content";
 import visibilityTitle from "@hyacine/plugin-visibility-title";
 import nyxPlayer from "@hyacine/plugin-nyx-player";
 import articleStatistics from "@hyacine/plugin-article-statistics";
+import MouseFirework from "@hyacine/mouse-firework";
 
 export default defineConfig({
   injectPoints: {
@@ -27,8 +28,22 @@ export default defineConfig({
   },
   plugins: [
     siteUptime({
-      siteCreatedAt: "2024-01-01T00:00:00Z",
+      siteCreatedAt: "2026-07-13T00:00:00Z",
       prefixText: "本站已运行",
+    }),
+    MouseFirework({
+      colors: [
+        "rgba(182, 246, 255, 0.6)",
+        "rgba(221, 255, 190, 0.6)",
+        "rgba(187, 222, 214, 0.6)",
+        "rgba(184, 244, 255, 0.6)",
+        "rgba(184, 247, 205, 0.6)",
+        "rgba(212, 234, 255, 0.6)",
+        "rgba(160, 255, 208, 0.6)",
+        "rgba(128, 255, 191, 0.6)",
+      ],
+      count: 24,
+      radius: 16,
     }),
     mouseFirework({
       count: 16,
@@ -74,8 +89,8 @@ export default defineConfig({
       enable: true,
       urls: [
         {
-          name: "默认歌单",
-          url: "https://music.163.com/m/playlist?id=12834717281&creatorId=12676493230",
+          name: "ichika Nito前卫电吉他指弹",
+          url: "https://music.163.com/#/playlist?id=12717030189",
         },
       ],
       preset: "shokax",

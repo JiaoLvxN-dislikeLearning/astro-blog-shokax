@@ -108,8 +108,7 @@ export const aboutDialogNodes = [
 1. 我是谁，以及我在持续关注什么。
 2. 这个博客会写什么、怎么写、为什么这样写。
 3. 如果你想交流，可以通过哪些方式联系我。
-
-为了减少“一次性介绍信息”带来的阅读负担，下面放了一个可交互的对话组件。你可以点击不同选项查看对应回复。
+。
 
 <AboutDialog
   client:load
@@ -119,9 +118,3 @@ export const aboutDialogNodes = [
   authorAvatar={aboutAuthorAvatar}
   nodes={aboutDialogNodes}
 />
-
-你可以直接编辑 `src/content/about.mdx` 里的 `aboutDialogNodes` 来预先定义：
-
-- 对话内容（每个节点的文本）
-- 可选回复（每个按钮）
-- 对应回复（按钮跳转到哪个节点）

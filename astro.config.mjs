@@ -106,7 +106,7 @@ if (themeConfig.diagnostics?.suppressFsWatcherMaxListenersWarning !== false) {
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://preview.astro.kaitaku.xyz",
+  site: "https://blog.jiaolvxn.dpdns.org",
   trailingSlash: "always",
   build: {
     format: "directory",
