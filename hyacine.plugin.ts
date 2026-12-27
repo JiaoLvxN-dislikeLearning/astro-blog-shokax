@@ -9,7 +9,6 @@ import aiContent from "@hyacine/plugin-ai-content";
 import visibilityTitle from "@hyacine/plugin-visibility-title";
 import nyxPlayer from "@hyacine/plugin-nyx-player";
 import articleStatistics from "@hyacine/plugin-article-statistics";
-import MouseFirework from "@hyacine/mouse-firework";
 
 export default defineConfig({
   injectPoints: {
@@ -31,7 +30,7 @@ export default defineConfig({
       siteCreatedAt: "2026-07-13T00:00:00Z",
       prefixText: "本站已运行",
     }),
-    MouseFirework({
+    mouseFirework({
       colors: [
         "rgba(182, 246, 255, 0.6)",
         "rgba(221, 255, 190, 0.6)",
