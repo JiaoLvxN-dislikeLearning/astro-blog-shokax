@@ -1,4 +1,3 @@
-// cannot use path alias here because unocss can not resolve it
 import { defineConfig } from "./toolkit/themeConfig";
 
 export default defineConfig({
@@ -64,14 +63,21 @@ export default defineConfig({
                 title: "Cloudflare",
                 desc: "赛博义父",
                 author: "Matthew Prince",
-                avatar: "https://fastcdn.hoyoverse.com/mi18n/hk4e_global/m20260831hy5hazqvb4/upload/3c874abd5b4dc9304417809a173d83e0_906518605061360038.png?x-oss-process=image/format,webp/quality,Q_90",
+                avatar: "https://s41.ax1x.com/2026/12/27/puAg5cR.webp",
+            },
+            {
+                url: "https://www.nodeloc.com/",
+                title: "NodeLoc",
+                desc: "IT&杂谈社区",
+                author: "nodeloc",
+                avatar: "https://s41.ax1x.com/2026/12/27/puAg439.webp",
             },
             {
                 url: "https://www.yabaka.cyou/",
                 title: "yabaka.cyou",
                 desc: "運命に任せて",
                 author: "やばか",
-                avatar: "/b_017c6bc72544d3b8fd38456528fb889c.jpg",
+                avatar: "https://s41.ax1x.com/2026/12/27/puAgh9J.webp",
             },
             ],
     },
@@ -83,5 +89,18 @@ export default defineConfig({
             url: "https://music.163.com/#/playlist?id=12717030189",
         },
         ],
+    },
+    comments: {
+        enable: true,
+        waline: {
+        serverURL: "https://waline-netlify-jiaolvxn.netlify.app/.netlify/functions/comment",
+        dark: "auto",
+        },
+    },
+    cover: {
+        enable: true,
+        preload: true,
+        advancedCarousel: true, 
+        coverUrls: [],
     },
 });
